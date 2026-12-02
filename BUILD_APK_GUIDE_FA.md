@@ -36,8 +36,8 @@ gradlew.bat assembleDebug      # ویندوز
 بعد از Push کردن پروژه:
 
 ```bash
-git tag v1.1.0
-git push origin v1.1.0
+git tag v1.2.0
+git push origin v1.2.0
 ```
 
 GitHub Actions فایل APK دیباگ را در Release همان Tag منتشر می‌کند. این APK برای آزمایش و نصب مناسب است؛ برای انتشار رسمی در فروشگاه‌ها بهتر است نسخه Release را با کلید امضای اختصاصی خودتان امضا کنید و کلید را داخل مخزن عمومی قرار ندهید.
