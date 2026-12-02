@@ -4,6 +4,7 @@
 
 ### Fixed
 - Build: real Gradle wrapper added (`gradlew`, `gradlew.bat`, `gradle-wrapper.jar`, `gradle-wrapper.properties` @ 8.9); the previous scripts were a fragile custom download hack and `gradle/wrapper/` was empty.
+- Build: fixed JVM-target mismatch (`compileDebugJavaWithJavac` 1.8 vs `compileDebugKotlin` 17) by aligning Java/Kotlin compile targets to 17; the project could not compile before.
 - Crash: duplicate or invalid transaction ids could crash the lists (LazyColumn `key` collisions); ids are now repaired on load and guaranteed unique on create.
 - Bug: dark mode, display currency and the account list were lost on every app restart; all are now persisted.
 - Bug: accounts referenced by restored/imported transactions now appear automatically in the Accounts tab.
