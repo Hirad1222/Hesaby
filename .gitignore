@@ -2,6 +2,10 @@
 .idea/
 /build/
 /app/build/
-local.properties
+/local.properties
 *.iml
 .DS_Store
+captures/
+.kotlin/
+*.apk
+*.aab
