@@ -612,8 +612,8 @@ fun SettingsScreen(
         item {
             Card(shape = RoundedCornerShape(18.dp), colors = CardDefaults.cardColors(containerColor = GreenLight)) {
                 Column(Modifier.padding(16.dp)) {
-                    Text("HESABY · نسخه 1.2.0", color = Green, fontWeight = FontWeight.Bold)
-                    Text("متن‌باز با مجوز MIT · اطلاعات فقط روی دستگاه شما ذخیره می‌شود", color = Green, fontSize = 12.sp, modifier = Modifier.padding(top = 6.dp))
+                    Text("حسابی (HESABY) · نسخه 1.0.0", color = Green, fontWeight = FontWeight.Bold)
+                    Text("دستیار هوشمند مدیریت مالی شخصی شما؛ ثبت سریع درآمد و هزینه، مدیریت حساب‌ها و کارت‌های بانکی، بودجه‌بندی ماهانه، اهداف مالی، یادآورها و گزارش‌های تصویری. همه اطلاعات فقط روی همین دستگاه ذخیره می‌شود و هیچ‌گاه به جایی ارسال نمی‌شود.", color = Green, fontSize = 12.sp, modifier = Modifier.padding(top = 6.dp))
                 }
             }
         }
