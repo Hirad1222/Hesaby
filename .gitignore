@@ -9,3 +9,8 @@ captures/
 .kotlin/
 *.apk
 *.aab
+
+# Release signing credentials - never upload to GitHub
+keystore.properties
+*.keystore
+*.jks
